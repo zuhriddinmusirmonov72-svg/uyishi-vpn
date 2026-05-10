@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.flex {
+  display: flex;
+}
+
+.grid {
+  display: grid;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.px-10 {
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.py-5 {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.p-10 {
+  padding: 40px;
+}
+
+.mt-4 {
+  margin-top: 16px;
+}
+
+.mt-6 {
+  margin-top: 24px;
+}
+
+.mb-6 {
+  margin-bottom: 24px;
+}
+
+.mb-10 {
+  margin-bottom: 40px;
+}
+
+.text-xl {
+  font-size: 20px;
+}
+
+.text-3xl {
+  font-size: 28px;
+}
+
+.text-5xl {
+  font-size: 48px;
+}
+
+.font-bold {
+  font-weight: bold;
+}
+
+.text-gray {
+  color: gray;
+}
+
+.text-gray-500 {
+  color: #6b7280;
+}
+
+.text-red {
+  color: red;
+}
+
+.space-x-6 > * {
+  margin-right: 24px;
+}
+
+.space-x-6 > *:last-child {
+  margin-right: 0;
+}
+
+.space-x-4 > * {
+  margin-right: 16px;
+}
+
+.space-x-4 > *:last-child {
+  margin-right: 0;
+}
+
+.space-y-3 > * {
+  margin-bottom: 12px;
+}
+
+.space-y-3 > *:last-child {
+  margin-bottom: 0;
+}
+
+#imgg{
+  margin-left: 160px;
+}
+
+#im{
+  margin-top: 90px;
+  margin-left: 170px;
+}
+
+#P {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+button {
+  cursor: pointer;
+  width: 150px;
+  height: 50px;
+  border: none;
+  background: none;
+}
+
+.bg-red {
+  background-color: #F53838;
+  color: white;
+}
+
+.bg-red-500 {
+  background-color: #F53838;
+  color: white;
+}
+
+.border {
+  border: 1px solid #ccc;
+}
+
+.border-red {
+  border: 1px solid red;
+}
+
+.border-red-500 {
+  border: 1px solid #ef4444;
+}
+
+.rounded-full {
+  border-radius: 999px;
+}
+
+.rounded-lg {
+  border-radius: 10px;
+}
+
+.rounded-xl {
+  border-radius: 15px;
+}
+
+.shadow-lg {
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.gap-6 {
+  gap: 24px;
+}
+
+.gap-10 {
+  gap: 40px;
+}
+
+.h-80 {
+  height: 320px;
+}
+
+.bg-gray-100 {
+  background-color: #f3f4f6;
+}
+
+.leading-tight {
+  line-height: 1.1;
+}
